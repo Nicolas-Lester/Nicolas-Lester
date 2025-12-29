@@ -1,7 +1,7 @@
 # Nicolás Herrera 👋
 
 ## Acerca de mí
-Soy estudiante de **Ingeniería en Informática en INACAP** (últimos semestres).  
+Soy egresado de **Ingeniería en Informática en INACAP** (Promoción 2025).  
 Me apasiona el desarrollo web, la gestión de proyectos y la inteligencia de negocios, con bases en **cloud (AWS)**, **ciberseguridad** y **DevOps**.
 
 He trabajado en proyectos como:  
