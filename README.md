@@ -1,57 +1,78 @@
-# ¡Hola! Soy Nicolás Herrera 👋 
-### Ingeniero en Informática | Full-Stack Developer | Cloud & DevOps Enthusiast
+<h1 align="center">Hola, soy Nicolás Herrera 👋</h1>
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/nicolas-herrera-montes" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+<p align="center">
+  <a href="https://github.com/Nicolas-Lester">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=620&lines=Ingeniero+en+Inform%C3%A1tica;Desarrollador+Backend+con+Python;APIs+REST+%C2%B7+FastAPI+%C2%B7+Django;IA+aplicada+%C2%B7+Docker+%C2%B7+Azure" alt="Typing SVG" />
   </a>
-  <a href="https://www.nicolas-herrera.dev" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-25292e?style=for-the-badge&logo=react&logoColor=white" alt="Portfolio">
-  </a>
-  <a href="mailto:nicolasherreramontes625@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/nicolas-herrera-montes" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://nicolas-herrera.dev" target="_blank"><img src="https://img.shields.io/badge/Portafolio-25292e?style=for-the-badge&logo=angular&logoColor=white" alt="Portafolio"></a>
+  <a href="mailto:nicolasherreramontes625@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://komarev.com/ghpvc/?username=Nicolas-Lester&color=36BCF7&style=for-the-badge&label=Visitas" alt="Visitas" />
 </p>
 
 ---
 
 ### 👨‍💻 Sobre mí
 
-Soy un apasionado por construir soluciones tecnológicas robustas y escalables. Mi enfoque combina el desarrollo **Full-Stack** con una fuerte curiosidad por la cultura **DevOps** y la infraestructura **Cloud**.
+Ingeniero en Informática titulado de INACAP (2026), enfocado en desarrollo backend con Python, creación y consumo de APIs, integraciones e IA aplicada.
 
-* 🚀 **Experiencia Reciente:** Realicé mi práctica profesional en **Nebulan**, fortaleciendo mis habilidades en entornos ágiles y proyectos reales.
-* ⚙️ **Background Único:** Mi experiencia previa gestionando procesos industriales de alta precisión me otorgó una disciplina operativa y atención al detalle que hoy aplico en cada línea de código.
-* 🐧 **Linux Lover:** Usuario y entusiasta de **Fedora**.
-
----
-
-### 🛠️ Mi Stack Tecnológico
-
-| Categoría | Tecnologías |
-| :--- | :--- |
-| **Lenguajes** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-CC2927?style=flat-square&logo=postgresql&logoColor=white) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) |
-| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) |
-| **Cloud & DevOps** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white) |
-| **Sistemas** | ![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+- 🏭 **FERAM** (2026): desarrollé APIs con FastAPI para un cotizador inteligente basado en IA, integré la API de Claude para extraer datos desde PDF y entrené modelos Qwen con fine-tuning LoRA.
+- ☁️ **Nebulan** (práctica, 2026): integraciones con Microsoft Graph y Azure, arquitectura serverless con Function Apps y pipelines CI/CD en Azure.
+- 🍕 **Proyectos para clientes** en producción, con backend, frontend e integración de pagos.
+- 🐧 Usuario de Linux (Fedora).
+- 🌱 Próximo objetivo: **Java y Spring Boot**.
+- 📫 Disponible para nuevas oportunidades. Escríbeme por LinkedIn o correo.
 
 ---
 
-### 🚀 Proyectos Destacados
-
-* **[PataRescata 🐾](https://github.com/Nicolas-Lester/PataRescata):** Gestión integral de adopción de mascotas con analítica de datos.
-* **[CobroSeguroPro 🏠](https://github.com/Nicolas-Lester/CobroSeguroPro):** Landing page enfocada en conversión y UX para asesoría de seguros.
-* **Infosu 👨‍💼:** Plataforma de gestión de talento humano desarrollada en Django.
-
----
-
-### 📊 Estadísticas de GitHub
+### 🛠️ Tecnologías
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Nicolas-Lester&show_icons=true&theme=radical" alt="GitHub Stats" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,js,html,css,angular,react,ts&perline=10" alt="Lenguajes y frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,redis,docker,azure,linux,git,github,postman,vscode&perline=10" alt="Herramientas" />
+</p>
+
+| Área | Lo que uso |
+| :--- | :--- |
+| **Backend** | Python, FastAPI, Django / DRF, Flask, APIs REST, JWT |
+| **IA aplicada** | API de Claude, fine-tuning con LoRA, búsqueda vectorial con Qdrant, procesamiento de PDF |
+| **Bases de datos** | PostgreSQL, SQL Server / T-SQL, Redis |
+| **Frontend** | Angular, HTML, CSS, Bootstrap · React y TypeScript en proyectos |
+| **Cloud y DevOps** | Docker, Azure (App Service, Function Apps, Static Web Apps, Pipelines, Key Vault), CI/CD, Linux |
+
+---
+
+### 🚀 Proyectos destacados
+
+| Proyecto | Descripción | Stack |
+| :--- | :--- | :--- |
+| 🍕 **La Fontana** *(cliente, en producción)* | Pedidos en línea para pizzería: carta, armador de pizzas, reserva de stock y pago con Mercado Pago (webhook firmado). | Django REST · PostgreSQL · React · TypeScript · Docker |
+| 🛡️ **[Cobro Seguro Pro](https://cobroseguropro.cl)** *(cliente)* | Sitio web para empresa de gestión de cobro de seguros, con formulario validado y diseño responsive. | JavaScript · Chakra UI |
+| 🐾 **[Pata Rescata](https://github.com/NashoWarner/PataRescata-Proyecto-Titutlo)** *(proyecto de título)* | Plataforma de adopción responsable de mascotas con paneles de análisis para fundaciones. | Django · PostgreSQL |
+| 🥗 **[ObraFit](https://github.com/Nicolas-Lester/ObraFit)** | Nutrición y bienestar para trabajadores de la construcción: más de 500 recetas, quiz y sistema de logros. | Django REST · PostgreSQL · React · Docker |
+
+---
+
+### 📊 Estadísticas
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nicolas-Lester&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&locale=es" alt="Estadísticas" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nicolas-Lester&layout=compact&theme=tokyonight&hide_border=true&locale=es" alt="Lenguajes más usados" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Nicolas-Lester&theme=tokyonight&hide_border=true&locale=es" alt="Racha de contribuciones" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Nicolas-Lester/Nicolas-Lester/output/github-snake-dark.svg" alt="Animación de contribuciones" />
 </p>
 
 ---
 
 ### ⚡ Dato curioso
-Vengo del mundo de la producción industrial a macroescala. Esa experiencia me enseñó que, ya sea operando maquinaria crítica o desplegando código a producción, la clave está en el rigor, la prevención de fallos y la mejora continua.
+
+Antes de la informática trabajé en producción industrial a gran escala. De ahí me traje el rigor, la prevención de fallos y la mejora continua que hoy aplico al código.
