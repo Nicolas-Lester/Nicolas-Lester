@@ -59,11 +59,6 @@ Ingeniero en Informática titulado de INACAP (2026), enfocado en desarrollo back
 ### 📊 Estadísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nicolas-Lester&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&locale=es" alt="Estadísticas" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nicolas-Lester&layout=compact&theme=tokyonight&hide_border=true&locale=es" alt="Lenguajes más usados" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=Nicolas-Lester&theme=tokyonight&hide_border=true&locale=es" alt="Racha de contribuciones" />
 </p>
 
